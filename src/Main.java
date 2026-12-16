@@ -64,6 +64,26 @@ public class Main {
 
         System.out.println("Total credits: "
                 + totalCredits(students));
+
+        System.out.println("\n=== ERROR HANDLING TEST ===");
+
+        try {
+            s1.updateGPA(5.0);
+        } catch (IllegalArgumentException e) {
+            System.out.println("Error: " + e.getMessage());
+        }
+
+        try {
+            s1.addCredits(-10);
+        } catch (IllegalArgumentException e) {
+            System.out.println("Error: " + e.getMessage());
+        }
+
+        try {
+            course.addStudent(s1, 10);
+        } catch (IllegalArgumentException e) {
+            System.out.println("Error: " + e.getMessage());
+        }
     }
 
 
