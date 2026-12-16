@@ -1,14 +1,14 @@
 
 public class Student {
 
-    // Private fields
+
     private String name;
     private String id;
     private String major;
     private double gpa;
     private int credits;
 
-    // Constructor
+
     public Student(String name, String id, String major) {
         setName(name);
         setId(id);
@@ -17,7 +17,7 @@ public class Student {
         this.credits = 0;
     }
 
-    // Getters
+
     public String getName() {
         return name;
     }
@@ -38,7 +38,7 @@ public class Student {
         return credits;
     }
 
-    // Setters
+
     public void setName(String name) {
         if (name == null || name.trim().isEmpty()) {
             throw new IllegalArgumentException("Invalid name");
@@ -76,7 +76,7 @@ public class Student {
         }
     }
 
-    // Add credits
+
     public void addCredits(int c) {
         if (c < 0) {
             throw new IllegalArgumentException("Invalid credits");
@@ -84,17 +84,16 @@ public class Student {
         setCredits(credits + c);
     }
 
-    // Update GPA
+
     public void updateGPA(double newGPA) {
         setGpa(newGPA);
     }
 
-    // Check honors status
     public boolean isHonors() {
         return gpa >= 3.5;
     }
 
-    // Display student information
+
     @Override
     public String toString() {
         return "Name: " + name
