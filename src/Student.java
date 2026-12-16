@@ -105,5 +105,4 @@ void main() {
                     + ", GPA: " + gpa
                     + ", Credits: " + credits;
         }
-
- ]
+    }
